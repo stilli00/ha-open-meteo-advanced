@@ -1,11 +1,12 @@
 {
   "domain": "open_meteo_advanced",
   "name": "Open-Meteo Advanced",
-  "version": "1.0.0",
+  "codeowners": ["@stilli00", "@m-l"],
   "config_flow": true,
-  "documentation": "https://open-meteo.com/en/docs",
-  "requirements": [],
   "dependencies": [],
-  "codeowners": [],
-  "iot_class": "cloud_polling"
+  "documentation": "https://github.com/stilli00/ha-open-meteo-advanced",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/stilli00/ha-open-meteo-advanced/issues",
+  "requirements": [],
+  "version": "1.4.2"
 }
